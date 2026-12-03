@@ -22,3 +22,7 @@ dataset/*.gz
 
 # IDE settings
 .vscode/
+
+# Temporary testing files
+app/Screenshot*.png
+app/test_image_preproccessing.py
