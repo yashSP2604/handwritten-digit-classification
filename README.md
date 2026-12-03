@@ -88,7 +88,11 @@ Digit Classification/
    pip install -r requirements.txt
    ```
 
-4. Run the notebook to train the model and generate the saved model artifact.
+4. Generate the trained model:
+
+Open and run notebooks/digit_classification.ipynb to train the Random Forest model and generate the saved model artifact.
+
+Note: The trained model (random_forest_model.pkl) is not included in this repository. You must generate it before launching the Flask application.
 
 5. Start the Flask application:
 
